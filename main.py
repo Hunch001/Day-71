@@ -292,7 +292,7 @@ def gravatar_url(email, size=100):
     return f"https://www.gravatar.com/avatar/{email_hash}?s={size}&d=identicon"
 
 
-app.jinja_env.globals["gravatar_url"] = gravatar_url
+app.jinja_env.globals["gravatar"] = gravatar_url
 
 
 if __name__ == "__main__":
